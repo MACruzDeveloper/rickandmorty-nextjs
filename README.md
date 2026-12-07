@@ -1,6 +1,6 @@
 # UI-FRONT
 
-> Frontend test Rick and Morty api with NextJs and Typescript
+> Frontend test with the Rick and Morty API, Next.js and TypeScript
 
 ## Env Setup
   - node: `20.10.0`
